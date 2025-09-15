@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Models;
+
+use App\Core\BaseModel;
+
+class Category extends BaseModel
+{
+    protected $table = 'categories';
+    protected $fillable = ['name', 'created_by', 'updated_by'];
+}
